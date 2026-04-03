@@ -2,9 +2,6 @@ package com.spring.skill8;
 
 import javax.persistence.*;
 
-// ============================================================
-// TASK 1: Product entity with fields id, name, category, price
-// ============================================================
 
 @Entity
 @Table(name = "products")
